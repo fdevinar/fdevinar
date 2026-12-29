@@ -37,7 +37,6 @@ A personal hockey card collection manager connecting to the NHL API for live dat
 <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" />
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
 <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
-<img src="https://img.shields.io/badge/AI%20Assistance-Low-blue?style=flat-square" alt="Low AI Assistance" />
 
 **[rase](https://github.com/fdevinar/rase)** — Resource Allocation Simulation Engine
 Full-stack app with a Java + Spring Boot backend exposing a REST API, PostgreSQL for data persistence, and a React frontend.
@@ -45,13 +44,11 @@ Full-stack app with a Java + Spring Boot backend exposing a REST API, PostgreSQL
 <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
 <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
 <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
-<img src="https://img.shields.io/badge/AI%20Assistance-Low-blue?style=flat-square" alt="Low AI Assistance" />
 
 **[boogie-of-the-deep](https://github.com/fdevinar/boogie-of-the-deep)** — Text/image & sound adventure game
 built in React. You explore a ship, collecting items and interacting with your surroundings as the story unfolds.
 <br>
 <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
-<img src="https://img.shields.io/badge/AI%20Assistance-Low-blue?style=flat-square" alt="Low AI Assistance" />
 
 ---
 
