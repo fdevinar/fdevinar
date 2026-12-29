@@ -23,6 +23,11 @@ Fullstack developer building across web, systems , and games — simulation engi
 ---
 
 ### 🚧 In Progress
+** SOON TO BE ANNOUNCED **
+
+---
+
+### ⭐ Featured Projects
 
 **[slapshot-stash](https://github.com/fdevinar/slapshot-stash)** — NHL Card Collection Manager *(early stage)*
 A personal hockey card collection manager connecting to the NHL API for live data.
@@ -30,10 +35,6 @@ A personal hockey card collection manager connecting to the NHL API for live dat
 <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" />
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
 <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
-
----
-
-### ⭐ Featured Projects
 
 **[rase](https://github.com/fdevinar/rase)** — Resource Allocation Simulation Engine
 Full-stack app with a Java + Spring Boot backend exposing a REST API, PostgreSQL for data persistence, and a React frontend.
