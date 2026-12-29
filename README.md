@@ -18,7 +18,9 @@
 
 ### 👋 About
 
-Fullstack developer building across web, systems , and games — simulation engine, narrative game, experiments and fun learning tools and projects. Currently deepening my React and Node/Express skills through hands-on project Slapshot-Stash.
+Developer building across web, systems, and games — simulation engines, narrative games, experiments, and fun learning tools and projects.
+
+Currently exploring AI-assisted game development, working on an upcoming mobile game project. My previous projects were built with low AI assistance, with hands-on involvement across the entire codebase. Now experimenting with high AI assistance and new ways to bring creative ideas to life.
 
 ---
 
@@ -28,6 +30,8 @@ Fullstack developer building across web, systems , and games — simulation engi
 ---
 
 ### ⭐ Featured Projects
+
+<img src="https://img.shields.io/badge/AI%20Assistance-Low-blue?style=flat-square" alt="Low AI Assistance" />
 
 **[slapshot-stash](https://github.com/fdevinar/slapshot-stash)** — NHL Card Collection Manager *(early stage)*
 A personal hockey card collection manager connecting to the NHL API for live data.
